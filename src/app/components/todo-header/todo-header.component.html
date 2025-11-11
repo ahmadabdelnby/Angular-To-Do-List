@@ -1,0 +1,27 @@
+<header class="todo-header">
+  <h1 class="app-title">My Tasks</h1>
+  
+  <div class="input-container">
+    @if (hasTodos) {
+      <button 
+        class="toggle-all-btn"
+        (click)="toggleAll()"
+        type="button"
+        aria-label="Toggle all todos"
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+          <path d="M7.5 14.5L3 10l1.5-1.5L7.5 11.5 15 4l1.5 1.5L7.5 14.5z"/>
+        </svg>
+      </button>
+    }
+    
+    <input
+      type="text"
+      class="todo-input"
+      placeholder="What needs to be done?"
+      [(ngModel)]="newTodoTitle"
+      (keyup.enter)="addTodo()"
+      aria-label="New todo input"
+    />
+  </div>
+</header>

@@ -1,0 +1,49 @@
+@if (hasTodos) {
+  <footer class="todo-footer">
+    <div class="stats">
+      <span class="count">
+        <strong>{{ activeTodosCount }}</strong>
+        {{ activeTodosCount === 1 ? 'task' : 'tasks' }} left
+      </span>
+    </div>
+
+    <div class="filters">
+      <button
+        class="filter-btn"
+        [class.active]="currentFilter === 'all'"
+        (click)="setFilter('all')"
+        type="button"
+      >
+        All
+      </button>
+      <button
+        class="filter-btn"
+        [class.active]="currentFilter === 'active'"
+        (click)="setFilter('active')"
+        type="button"
+      >
+        Active
+      </button>
+      <button
+        class="filter-btn"
+        [class.active]="currentFilter === 'completed'"
+        (click)="setFilter('completed')"
+        type="button"
+      >
+        Completed
+      </button>
+    </div>
+
+    <div class="actions">
+      @if (completedTodosCount > 0) {
+        <button
+          class="clear-btn"
+          (click)="clearCompleted()"
+          type="button"
+        >
+          Clear completed
+        </button>
+      }
+    </div>
+  </footer>
+}

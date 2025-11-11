@@ -1,59 +1,180 @@
-# ToDoList
+# 📝 Angular Todo List Application
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.2.
+A modern, professional Todo List application built with **Angular 20** using standalone components, signals for reactive state management, and a clean component-based architecture.
 
-## Development server
+## ✨ Features
 
-To start a local development server, run:
+- ✅ **Create, Read, Update, Delete (CRUD)** operations for todos
+- 🎯 **Filter todos** by status (All, Active, Completed)
+- 💾 **Persistent storage** using localStorage
+- 🔄 **Toggle all todos** at once
+- 🗑️ **Clear completed** todos in one click
+- 📱 **Responsive design** - works on all devices
+- 🎨 **Clean UI** with muted green and orange colors (no gradients)
+- ⚡ **Fast and lightweight** using Angular Signals
+- ♿ **Accessible** with proper ARIA labels
 
-```bash
-ng serve
+## 🏗️ Project Structure
+
+```
+src/app/
+├── components/           # Feature components
+│   ├── todo-header/     # Header with input and toggle all
+│   ├── todo-item/       # Individual todo item display
+│   ├── todo-list/       # List container for todos
+│   └── todo-footer/     # Footer with filters and stats
+├── models/              # TypeScript interfaces and types
+│   ├── todo.model.ts    # Todo interface
+│   └── todo-filter.type.ts  # Filter type definition
+├── services/            # Business logic and state management
+│   └── todo.service.ts  # Todo service with Angular Signals
+└── app component files  # Main app component
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## 🎨 Design Principles
 
-## Code scaffolding
+- **Component-Based Architecture**: Each feature is isolated in its own component
+- **Separation of Concerns**: Business logic in services, presentation in components
+- **Type Safety**: Full TypeScript typing for better IDE support and error prevention
+- **Reactive State Management**: Using Angular Signals for efficient reactivity
+- **Clean Code**: Well-documented, readable, and maintainable code
+- **Accessibility First**: Proper semantic HTML and ARIA labels
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+## 🚀 Technologies Used
 
+- **Angular 20** - Latest version with standalone components
+- **TypeScript** - Type-safe JavaScript
+- **Angular Signals** - Modern reactive state management
+- **CSS3** - Custom styling with CSS variables
+- **LocalStorage API** - Data persistence
+
+## 📦 Installation & Setup
+
+### Prerequisites
+
+- Node.js (v18 or higher)
+- npm or yarn
+
+### Installation Steps
+
+1. Clone the repository
 ```bash
-ng generate component component-name
+git clone <repository-url>
+cd ToDo-List
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
+2. Install dependencies
 ```bash
-ng generate --help
+npm install
 ```
 
-## Building
-
-To build the project run:
-
+3. Start the development server
 ```bash
-ng build
+npm start
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+4. Open your browser and navigate to `http://localhost:4200`
 
-## Running unit tests
+## 🎯 Usage
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+### Adding a Todo
+- Type your task in the input field
+- Press **Enter** or click outside to add
+
+### Completing a Todo
+- Click the checkbox next to the todo item
+- Completed todos are marked with a strikethrough
+
+### Deleting a Todo
+- Hover over the todo item
+- Click the **X** button that appears
+
+### Filtering Todos
+- Click **All** to show all todos
+- Click **Active** to show incomplete todos
+- Click **Completed** to show completed todos
+
+### Toggle All
+- Click the arrow button in the header to toggle all todos at once
+
+### Clear Completed
+- Click **Clear completed** in the footer to remove all completed todos
+
+## 🎨 Color Scheme
+
+The application uses a professional color palette:
+
+- **Primary Green** (#7cb342) - For active/incomplete todos
+- **Primary Orange** (#ff9800) - For completed todos and delete actions
+- **Neutral Grays** - For backgrounds and text
+- **No Gradients** - Solid, muted colors for a clean look
+
+## 📱 Responsive Design
+
+The application is fully responsive and works seamlessly on:
+- 📱 Mobile devices (320px+)
+- 📱 Tablets (768px+)
+- 💻 Desktop (1024px+)
+
+## 🧪 Build for Production
 
 ```bash
-ng test
+npm run build
 ```
 
-## Running end-to-end tests
+The build artifacts will be stored in the `dist/` directory.
 
-For end-to-end (e2e) testing, run:
+## 📚 Component Documentation
 
-```bash
-ng e2e
-```
+### TodoService
+Central service managing all todo operations and state:
+- `addTodo()` - Add a new todo
+- `toggleTodo()` - Toggle completion status
+- `deleteTodo()` - Remove a todo
+- `toggleAll()` - Toggle all todos
+- `clearCompleted()` - Remove completed todos
+- `setFilter()` - Set current filter
 
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
+### TodoHeaderComponent
+Manages todo creation and toggle all functionality
 
-## Additional Resources
+### TodoItemComponent
+Displays individual todo with checkbox and delete button
 
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+### TodoListComponent
+Container for displaying filtered todo items
+
+### TodoFooterComponent
+Shows statistics and filter controls
+
+## 🤝 Best Practices Implemented
+
+✅ Standalone components (Angular 20 feature)  
+✅ Angular Signals for reactive state  
+✅ Smart/Presentational component pattern  
+✅ TypeScript strict mode  
+✅ Proper component encapsulation  
+✅ Accessibility (ARIA labels)  
+✅ Mobile-first responsive design  
+✅ Clean, maintainable code  
+✅ Comprehensive documentation  
+
+## 📄 License
+
+This project is open source and available for portfolio use.
+
+## 👤 Author
+
+Created as a professional portfolio project demonstrating modern Angular development practices.
+
+---
+
+**Perfect for adding to your resume/CV!** 🎓
+
+This project showcases:
+- Modern Angular development
+- Clean architecture
+- Component-based design
+- State management with Signals
+- Professional code organization
+- Production-ready code quality

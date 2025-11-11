@@ -1,0 +1,22 @@
+<div class="todo-list">
+  @if (filteredTodos.length > 0) {
+    <div class="todos-container">
+      @for (todo of filteredTodos; track todo.id) {
+        <app-todo-item
+          [todo]="todo"
+          (toggle)="handleToggle($event)"
+          (delete)="handleDelete($event)"
+        />
+      }
+    </div>
+  } @else {
+    <div class="empty-state">
+      <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" 
+          d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/>
+      </svg>
+      <p class="empty-message">No tasks to display</p>
+      <p class="empty-hint">Add a new task to get started!</p>
+    </div>
+  }
+</div>
